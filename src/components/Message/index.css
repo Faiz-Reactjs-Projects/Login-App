@@ -1,0 +1,16 @@
+/* Write your CSS here */
+
+.heading {
+  font-size: 45px;
+  color: #ffffff;
+}
+
+@media screen and (max-width: 577px) {
+  .inner-container {
+    height: 50vh;
+    width: 100vw;
+  }
+  .heading {
+    font-size: 25px;
+  }
+}
